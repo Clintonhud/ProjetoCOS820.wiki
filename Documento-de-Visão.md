@@ -42,7 +42,10 @@ Para a Figura 2, foram acrescidos componentes mais específicos, que detalham o 
 ## 2.3 Riscos Identificados
 A tabela 1 apresenta os riscos identificados nessa etapa. Vale ressaltar que a relação de riscos do projeto deve ser revisitada durante todas as etapas do mesmo:
 
-[Tabela 1]
+| Descrição do Risco | Possível Solução  | Probabilidade | Impacto |
+| --- | --- | --- | --- |
+| Atraso nas entregas | Reunião de acompanhamento do projeto diariamente. | baixa | grave |
+| Criação do ambiente de desenvolvimento | Testar as configurações do camunda, jhipster e o docker.\ Realizar suporte com o professor Toacy para configuração do ambiente.| baixa | grave |
 
 # 3 STAKEHOLDERS DO PROJETO
 
