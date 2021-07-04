@@ -63,7 +63,13 @@ Neste tópico serão apresentados e descritos as partes envolvidas no projeto e 
 
 ## 3.2 Relação dos Stakeholders
 
-[Tabela 3]
+| Profissional | Área da Pesquisa | Função |
+| --- | --- | --- |
+| Toacy | Engenharia de Software | Líder de Projeto/Arquiteto de Software |
+| Clinton | Engenharia de Software | Analista de Requisito |
+| Mariano | Engenharia de Software | Analista de Requisito |
+| Paulo | Análise de Redes Sociais | Desenvolvedor |
+| Tales | Engenharia de Software | Testador |
 
 # 4 VISÃO GERAL DO PRODUTO
 
@@ -72,7 +78,10 @@ O sistema que está sendo desenvolvido não fará interface com outros sistemas.
 
 ## 4.2 Resumo das Capacidades
 
-[Tabela 4]
+| Benefícios para o Cliente | Característica(s) que suporta o benefício |
+| --- | --- |
+| Acompanhamento pelo site da situação dos candidatos cadastrados. | Conforme o candidato for realizando as etapas do cadastro, a situação será atualizada. |
+| Banco de dados de documentos digitalizados dos candidatos. | No cadastro de documentação e formação o sistema salva as informações na base de dados podendo ser usado posteriormente em outros sistemas. |
 
 # 5 CARACTERÍSTICAS DO PRODUTO
 
