@@ -33,7 +33,7 @@ Buscando tornar o processo simples e normativo, este projeto se direciona a mode
 ## 2.2 Processo de Negócio
 As etapas para conclusão deste tipo de processo de seleção estão descritas na Figura 1 e na Figura 2, apresentando as etapas que compõem o fluxo de execução do processo de inscrição de novos alunos. Ressalta-se que as etapas descritas inicialmente na Figura 1, estão associadas a um fluxo normativo simples, onde estão descritas apenas as Tasks básicas, para que haja o entendimento e implementação básica do processo descrito.
 
-![Figura 1 -  Modelagem do Processo apenas com Tasks básicas](file:///D:/COPPE-UFRJ/1%20semestre/T%C3%B3picos%20Especiais%20ES%20I/SelecaoPesc_v2.9.png)
+![Figura 1 -  Modelagem do Processo apenas com Tasks básicas](https://drive.google.com/file/d/1XPTs4aep8eGOtnT5qF04zvLTHVxpv4bG/view?usp=sharing)
 
 Para a Figura 2, foram acrescidos componentes mais específicos, que detalham o processo como a tomada de decisão e tarefas realizadas pelo próprio sistema, ou seja, os gateways e services tasks respectivamente, que agregam eficiência no processo decisório do problema proposto.
 
