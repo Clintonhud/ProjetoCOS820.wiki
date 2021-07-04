@@ -54,7 +54,9 @@ Neste tópico serão apresentados e descritos as partes envolvidas no projeto e 
 
 | Papéis| Responsabilidades|
 | --- | --- |
-| Líder do Projeto | * - Orientar a equipe do projeto na execução das atividades; * - Representar o cliente no desenvolvimento do projeto; * - Avaliar os avanços no projeto; |
+| Líder do Projeto | * Orientar a equipe do projeto na execução das atividades; 
+* Representar o cliente no desenvolvimento do projeto; 
+* Avaliar os avanços no projeto; |
 | Analista de Requisito| - Definir o escopo do sistema; - Definir e modelar o processo; - Definir as características do sistema; - Documentar e atualizar os artefatos do projeto; |
 | Arquiteto de Software | - Definir a arquitetura a ser utilizada no desenvolvimento do projeto; |
 | Desenvolvedor | - Desenvolver o sistema; - Realizar o tratamento dos eventuais problemas de execução do sistema; |
