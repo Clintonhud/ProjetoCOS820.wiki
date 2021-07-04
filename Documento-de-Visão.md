@@ -45,14 +45,21 @@ A tabela 1 apresenta os riscos identificados nessa etapa. Vale ressaltar que a r
 | Descrição do Risco | Possível Solução  | Probabilidade | Impacto |
 | --- | --- | --- | --- |
 | Atraso nas entregas | Reunião de acompanhamento do projeto diariamente. | baixa | grave |
-| Criação do ambiente de desenvolvimento | Testar as configurações do camunda, jhipster e o docker.\ Realizar suporte com o professor Toacy para configuração do ambiente.| baixa | grave |
+| Criação do ambiente de desenvolvimento | Testar as configurações do camunda, jhipster e o docker.  Realizar suporte com o professor Toacy para configuração do ambiente.| baixa | grave |
 
 # 3 STAKEHOLDERS DO PROJETO
 
 ## 3.1 Papéis e Responsabilidades
 Neste tópico serão apresentados e descritos as partes envolvidas no projeto e suas respectivas responsabilidades.
 
-[Tabela 2]
+| Papéis| Responsabilidades|
+| --- | --- |
+| Líder do Projeto | - Orientar a equipe do projeto na execução das atividades; - Representar o cliente no desenvolvimento do projeto; - Avaliar os avanços no projeto; |
+| Analista de Requisito| - Definir o escopo do sistema; - Definir e modelar o processo; - Definir as características do sistema; - Documentar e atualizar os artefatos do projeto; |
+| Arquiteto de Software | - Definir a arquitetura a ser utilizada no desenvolvimento do projeto; |
+| Desenvolvedor | - Desenvolver o sistema; - Realizar o tratamento dos eventuais problemas de execução do sistema; |
+| Testador | - Realizar os testes das funcionalidades do sistema; - Apresentar relatórios dos erros ou falhas identificadas. |
+
 
 ## 3.2 Relação dos Stakeholders
 
