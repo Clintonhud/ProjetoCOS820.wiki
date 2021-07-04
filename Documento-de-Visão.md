@@ -1,10 +1,10 @@
 # 1 INTRODUÇÃO
 
 ## 1.1 Objetivo
-Desenvolvimento de sistema para acompanhar a inscrição dos candidatos para o processo de seleção dos cursos oferecidos pela instituição de ensino.
+<p>Desenvolvimento de sistema para acompanhar a inscrição dos candidatos para o processo de seleção dos cursos oferecidos pela instituição de ensino.<\p>
 
 ## 1.2 Escopo
-O sistema de cadastro de candidatos auxiliará a equipe de seleção na organização do envio de documentos que serão necessários para o processo de inscrição nos cursos. Após o envio, os dados serão checados e validados pelo sistema.
+<p>O sistema de cadastro de candidatos auxiliará a equipe de seleção na organização do envio de documentos que serão necessários para o processo de inscrição nos cursos. Após o envio, os dados serão checados e validados pelo sistema.<\p>
 
 Lista de documentos/dados que serão aceitos:
 - Dados Pessoais
