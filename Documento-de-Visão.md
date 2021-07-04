@@ -44,7 +44,7 @@ Para a Figura 2, foram acrescidos componentes mais específicos, que detalham o 
 **Figura 2 - Modelagem do Processo com gateways e Services Tasks**
 
 ## 2.3 Riscos Identificados
-A tabela 1 apresenta os riscos identificados nessa etapa. Vale ressaltar que a relação de riscos do projeto deve ser revisitada durante todas as etapas do mesmo:
+A tabela a seguir apresenta os riscos identificados nessa etapa. Vale ressaltar que a relação de riscos do projeto deve ser revisitada durante todas as etapas do mesmo:
 
 | Descrição do Risco | Possível Solução  | Probabilidade | Impacto |
 | --- | --- | :---: | :---: |
