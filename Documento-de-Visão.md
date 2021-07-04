@@ -1,23 +1,23 @@
 # 1 INTRODUÇÃO
 
 ## 1.1 Objetivo
-<p>Desenvolvimento de sistema para acompanhar a inscrição dos candidatos para o processo de seleção dos cursos oferecidos pela instituição de ensino.<\p>
+   Desenvolvimento de sistema para acompanhar a inscrição dos candidatos para o processo de seleção dos cursos oferecidos pela instituição de ensino.
 
 ## 1.2 Escopo
-<p>O sistema de cadastro de candidatos auxiliará a equipe de seleção na organização do envio de documentos que serão necessários para o processo de inscrição nos cursos. Após o envio, os dados serão checados e validados pelo sistema.<\p>
+   O sistema de cadastro de candidatos auxiliará a equipe de seleção na organização do envio de documentos que serão necessários para o processo de inscrição nos cursos. Após o envio, os dados serão checados e validados pelo sistema.
 
-Lista de documentos/dados que serão aceitos:
-- Dados Pessoais
-- Formação Superior 
-- Experiência profissional
-- Docência e outros documentos
+   Lista de documentos/dados que serão aceitos:
+   - Dados Pessoais
+   - Formação Superior 
+   - Experiência profissional
+   - Docência e outros documentos
 
-O projeto deverá implementar um “Process Aware Information System” seguindo a metodologia SCRUB e o desenvolvimento do sistema será no ambiente do Camunda com JHipster
+   O projeto deverá implementar um “Process Aware Information System” seguindo a metodologia SCRUB e o desenvolvimento do sistema será no ambiente do Camunda com JHipster
 
-Marcos do projeto:
-21/06 Entrega - Iteração 1 (Requisitos)
-12/07 Entrega - Iteração 2 (Implementação)
-19/07 Entrega - Iteração 3 (Introdução de Conceitos de KIP)
+   Marcos do projeto:
+   21/06 Entrega - Iteração 1 (Requisitos)
+   05/07 Entrega - Iteração 2 (Implementação)
+   19/07 Entrega - Iteração 3 (Introdução de Conceitos de KIP)
 
 # 2 CONTEXTO DO NEGÓCIO
 
