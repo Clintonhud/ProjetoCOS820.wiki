@@ -23,8 +23,11 @@ Marcos do projeto:
 
 ## 2.1 Relato do Problema
 A solução proposta está ligada ao processo de inscrição para o ingresso em um dos cursos fornecidos pela PESC-UFRJ.
+
 A cada trimestre, a Universidade Federal do Rio de Janeiro, juntamente com os grupos e áreas de pesquisa que a compõem, formalizam a chamada para novos alunos ingressantes para as áreas de mestrado e doutorado. As vagas para cada área variam de  acordo com a necessidade e disponibilidade de cada corpo docente responsável por uma determinada área de pesquisa.
+
 O processo para a seleção inicia com a inscrição do candidato a vaga desejada, onde são solicitados uma grande quantidade de informações sobre o candidato, onde, com base nessas informações são avaliados se a inscrição pode ser efetivamente validada e confirmada.
+
 Buscando tornar o processo simples e normativo, este projeto se direciona a modelar e construir um sistema base para a formalização desse processo, atuando com ferramentas específicas para a modelagem de processos, assim como a utilização do _Business Process Model and Notation_ (BPMN), fornecendo o fluxo de ações necessárias para construção do mesmo.
 
 ## 2.2 Processo de Negócio
