@@ -39,7 +39,7 @@ As etapas para conclusão deste tipo de processo de seleção estão descritas n
 
 Para a Figura 2, foram acrescidos componentes mais específicos, que detalham o processo como a tomada de decisão e tarefas realizadas pelo próprio sistema, ou seja, os gateways e services tasks respectivamente, que agregam eficiência no processo decisório do problema proposto.
 
-![Figura 2 - Modelagem do Processo com gateways e Services Tasks](https://github.com/Clintonhud/ProjetoCOS820/blob/main/Processo%20SCRUB%20para%20Disciplina/SelecaoPesc.png)
+![Figura 2 - Modelagem do Processo com gateways e Services Tasks](https://github.com/Clintonhud/ProjetoCOS820/blob/main/Processo%20SCRUB%20para%20Disciplina/SelecaoPesc_v3.png)
 :---:
 **Figura 2 - Modelagem do Processo com gateways e Services Tasks**
 
