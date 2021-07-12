@@ -133,16 +133,16 @@
         <tr>
             <td>17</td>
             <td>Deve alguma porta de decisão (exclusiva, inclusiva ou complexa) no modelo ser de fato representada como uma porta paralela ou vice-versa?</td>
-            <td></td>
-            <td></td>
             <td>x</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <td>18</td>
             <td>Existe algum fork, join ou merge entre dois ou mais fluxos de atividades que não devam ser sincronizados (controlados)? Existe algum fork, join ou merge no modelo que deve ser sincronizado?</td>
-            <td></td>
-            <td></td>
             <td>x</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <td>19</td>
